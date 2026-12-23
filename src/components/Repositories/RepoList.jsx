@@ -1,5 +1,5 @@
 import axios from "axios";
-import { useQuery } from "react-query";
+import { useQuery } from "@tanstack/react-query";
 import RepoCard from "./RepoCard";
 import Navbar from "../Navbar";
 import RepoFilters from "../Filters/RepoFilters";
@@ -9,7 +9,10 @@ const fetchRepos = () => {
   return axios.get("/repositories");
 };
 function Repo() {
-  const { isLoading, data, isError, error } = useQuery("repos", fetchRepos);
+  const { isLoading, data, isError, error } = useQuery({
+    queryKey: ["repos"],
+    queryFn: fetchRepos,
+  });
   //Render list of trending repos
   return (
     <>

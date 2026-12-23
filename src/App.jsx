@@ -4,7 +4,7 @@ import {
   Route,
   Redirect,
 } from "react-router-dom";
-import { QueryClientProvider, QueryClient } from "react-query";
+import { QueryClientProvider, QueryClient } from "@tanstack/react-query";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import RepoList from "./components/Repositories/RepoList";

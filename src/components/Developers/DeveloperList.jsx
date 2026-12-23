@@ -1,5 +1,5 @@
 import axios from "axios";
-import { useQuery } from "react-query";
+import { useQuery } from "@tanstack/react-query";
 import DeveloperCard from "./DeveloperCard";
 import Navbar from "../Navbar";
 import DeveloperFilters from "../Filters/DeveloperFilters";
@@ -8,10 +8,10 @@ const fetchDevelopers = () => {
   return axios.get("/developers");
 };
 function DeveloperList() {
-  const { isLoading, data, isError, error } = useQuery(
-    "developers",
-    fetchDevelopers
-  );
+  const { isLoading, data, isError, error } = useQuery({
+    queryKey: ["developers"],
+    queryFn: fetchDevelopers,
+  });
 
   //Render list of trending developers
   return (
