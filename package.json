@@ -2,32 +2,20 @@
   "name": "github-trending-clone",
   "version": "0.1.0",
   "private": true,
-  "proxy": "https://gh-trending-api.herokuapp.com",
+  "type": "module",
   "dependencies": {
-    "@testing-library/jest-dom": "^5.16.1",
-    "@testing-library/react": "^12.1.2",
-    "@testing-library/user-event": "^13.5.0",
     "axios": "^0.24.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-query": "^3.34.7",
     "react-router-dom": "^5.3.0",
-    "react-scripts": "5.0.0",
-    "react-select": "^5.2.2",
-    "sass": "^1.109.0",
-    "web-vitals": "^2.1.3"
+    "react-select": "^5.2.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
   },
   "browserslist": {
     "production": [
@@ -42,9 +30,16 @@
     ]
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@iconify/react": "^3.1.2",
+    "@vitejs/plugin-react": "^6.4.0",
     "autoprefixer": "^10.4.2",
-    "postcss-cli": "^9.1.0",
-    "tailwindcss": "^3.0.13"
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "postcss": "^8.5.35",
+    "sass": "^1.109.0",
+    "tailwindcss": "^3.0.13",
+    "vite": "^8.4.5"
   }
 }
