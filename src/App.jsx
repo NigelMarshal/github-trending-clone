@@ -1,10 +1,10 @@
 import {
   BrowserRouter as Router,
-  Switch,
+  Routes,
   Route,
-  Redirect,
-} from "react-router-dom";
-import { QueryClientProvider, QueryClient } from "react-query";
+  Navigate,
+} from "react-router";
+import { QueryClientProvider, QueryClient } from "@tanstack/react-query";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import RepoList from "./components/Repositories/RepoList";
@@ -20,17 +20,11 @@ function App() {
         <Header />
         <Wrapper className="container sm:container mx-auto pdng-responsive">
           <Router>
-            <Switch>
-              <Route exact path="/">
-                <Redirect to="/trending" />
-              </Route>
-              <Route path="/trending">
-                <RepoList />
-              </Route>
-              <Route path="/developers">
-                <DeveloperList />
-              </Route>
-            </Switch>
+            <Routes>
+              <Route path="/" element={<Navigate to="/trending" replace />} />
+              <Route path="/trending/*" element={<RepoList />} />
+              <Route path="/developers/*" element={<DeveloperList />} />
+            </Routes>
           </Router>
           <Footer />
         </Wrapper>
