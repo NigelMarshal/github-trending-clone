@@ -1,0 +1,55 @@
+import { readFileSync } from "node:fs";
+import axios from "axios";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { cleanup, render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router";
+import { afterEach, beforeEach, expect, test, vi } from "vitest";
+import DeveloperList from "./components/Developers/DeveloperList";
+import RepoList from "./components/Repositories/RepoList";
+
+//The real icons come from an outside service
+vi.mock("@iconify/react", () => ({ Icon: () => null }));
+
+//Answers with the real sample files, unless a test gives another answer
+let answer;
+beforeEach(() => {
+  answer = (address) => JSON.parse(readFileSync("public" + address, "utf8"));
+  vi.spyOn(axios, "get").mockImplementation(async (address) => ({
+    data: answer(address),
+  }));
+});
+afterEach(() => {
+  cleanup();
+  vi.restoreAllMocks();
+});
+
+const show = (list) =>
+  render(
+    <QueryClientProvider
+      client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}
+    >
+      <MemoryRouter>{list}</MemoryRouter>
+    </QueryClientProvider>
+  );
+
+test("the repositories page shows all sample repositories", async () => {
+  show(<RepoList />);
+  expect(await screen.findAllByRole("article")).toHaveLength(8);
+  expect(screen.getByRole("link", { name: /tiny-router/ })).toBeTruthy();
+  expect(screen.getByText("12,840")).toBeTruthy();
+});
+
+test("the developers page shows all sample developers", async () => {
+  show(<DeveloperList />);
+  expect(await screen.findAllByRole("article")).toHaveLength(8);
+  expect(screen.getByRole("link", { name: "Sample Ana" })).toBeTruthy();
+  expect(screen.getByRole("link", { name: /tiny-router/ })).toBeTruthy();
+});
+
+test("a failed request shows the error text", async () => {
+  answer = () => {
+    throw new Error("Network Error");
+  };
+  show(<RepoList />);
+  expect(await screen.findByText("Network Error")).toBeTruthy();
+});
