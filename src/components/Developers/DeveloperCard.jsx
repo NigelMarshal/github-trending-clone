@@ -13,10 +13,10 @@ function DeveloperCard({ developer }) {
   return (
     <article className="border border-gh-border border-t-0 border-l-0 border-r-0 last:rounded-b-lg last:border-b-0 p-4 flex">
       <span className="text-gh-gray-100">{developer.rank}</span>
-      <div className="mx-3">
+      <div className="mx-3 shrink-0">
         <a href={developer.url}>
           <img
-            className="rounded-full mx-5"
+            className="rounded-full sm:mx-5"
             width={48}
             src={developer.avatar}
             alt={"@" + developer.username}
@@ -25,7 +25,7 @@ function DeveloperCard({ developer }) {
       </div>
       <div className="sm:flex flex-auto">
         <div className="w-10/12 md:flex">
-          <div className="w-1/2">
+          <div className="md:w-1/2">
             <h2 className="font-semibold text-blue-500">
               <a href={developer.url}>{developer.name}</a>
             </h2>
@@ -33,7 +33,7 @@ function DeveloperCard({ developer }) {
               <a href={developer.url}>{developer.username}</a>
             </p>
           </div>
-          <div className="w-1/2">
+          <div className="md:w-1/2">
             <div className="lg:m-0 md:m-0 m-3">
               {developer.popularRepository?.repositoryName && (
                 <div>
