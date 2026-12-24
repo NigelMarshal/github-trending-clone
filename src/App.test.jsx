@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import axios from "axios";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import DeveloperList from "./components/Developers/DeveloperList";
@@ -93,4 +93,25 @@ test("a developer without a popular repository is shown", async () => {
   show(<DeveloperList />);
   expect(await screen.findByRole("link", { name: "Ana" })).toBeTruthy();
   expect(screen.queryByText("Popular repo")).toBeNull();
+});
+
+test("the language filter shows only the repositories in that language", async () => {
+  show(<RepoList />);
+  await screen.findAllByRole("article");
+  const choose = (option) => {
+    fireEvent.keyDown(screen.getByRole("combobox", { name: "Language" }), {
+      key: "ArrowDown",
+    });
+    fireEvent.click(screen.getByRole("option", { name: option }));
+  };
+
+  choose("TypeScript");
+  const cards = screen.getAllByRole("article");
+  expect(cards).toHaveLength(2);
+  cards.forEach((card) =>
+    expect(within(card).getByText("TypeScript")).toBeTruthy()
+  );
+
+  choose("Any language");
+  expect(screen.getAllByRole("article")).toHaveLength(8);
 });
