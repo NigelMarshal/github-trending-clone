@@ -53,3 +53,44 @@ test("a failed request shows the error text", async () => {
   show(<RepoList />);
   expect(await screen.findByText("Network Error")).toBeTruthy();
 });
+
+const repo = {
+  rank: 1,
+  username: "ana",
+  repositoryName: "router",
+  url: "https://github.com/ana/router",
+  totalStars: 0,
+  forks: 0,
+  starsSince: 0,
+};
+
+test.each([
+  ["a web page", "<!doctype html><p>index</p>"],
+  ["an object", { message: "rate limit" }],
+  ["an empty item", [null]],
+  ["an item without its fields", [{ rank: 1 }]],
+  ["a repository without a star count", [{ ...repo, totalStars: undefined }]],
+  ["a repository with an empty builder", [{ ...repo, builtBy: [null] }]],
+])("a wrong answer shows the error text: %s", async (_, wrong) => {
+  answer = () => wrong;
+  show(<RepoList />);
+  expect(await screen.findByText(/not a complete list/)).toBeTruthy();
+  cleanup();
+  show(<DeveloperList />);
+  expect(await screen.findByText(/not a complete list/)).toBeTruthy();
+});
+
+test("a repository with zero stars and no builders is shown", async () => {
+  answer = () => [repo];
+  show(<RepoList />);
+  expect(await screen.findAllByRole("article")).toHaveLength(1);
+});
+
+test("a developer without a popular repository is shown", async () => {
+  answer = () => [
+    { rank: 1, username: "ana", name: "Ana", url: "https://github.com/ana" },
+  ];
+  show(<DeveloperList />);
+  expect(await screen.findByRole("link", { name: "Ana" })).toBeTruthy();
+  expect(screen.queryByText("Popular repo")).toBeNull();
+});

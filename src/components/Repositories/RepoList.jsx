@@ -5,9 +5,21 @@ import Navbar from "../Navbar";
 import RepoFilters from "../Filters/RepoFilters";
 
 //The trending API is offline, so this reads made-up sample data
-const fetchRepos = () => {
-  return axios.get("/sample-data/repositories.json");
+const fetchRepos = async () => {
+  const { data } = await axios.get("/sample-data/repositories.json");
+  //A card needs these fields; without the check a wrong answer blanks the page
+  const isComplete = (repo) =>
+    repo?.username &&
+    repo.repositoryName &&
+    repo.url &&
+    Number.isFinite(repo.totalStars) &&
+    (repo.builtBy ?? []).every(Boolean);
+  if (!Array.isArray(data) || !data.every(isComplete)) {
+    throw new Error("The answer is not a complete list of repositories");
+  }
+  return data;
 };
+
 function Repo() {
   const { isLoading, data, isError, error } = useQuery({
     queryKey: ["repos"],
@@ -25,8 +37,7 @@ function Repo() {
         {isLoading && (
           <p className="m-2 text-white">Fetching trending items...</p>
         )}
-        {data &&
-          data?.data.map((repo) => <RepoCard key={repo.rank} repo={repo} />)}
+        {data && data.map((repo) => <RepoCard key={repo.rank} repo={repo} />)}
       </div>
     </>
   );

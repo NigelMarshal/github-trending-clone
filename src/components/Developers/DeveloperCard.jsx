@@ -37,7 +37,7 @@ function DeveloperCard({ developer }) {
           </div>
           <div className="w-1/2">
             <div className="lg:m-0 md:m-0 m-3">
-              {developer.popularRepository.repositoryName && (
+              {developer.popularRepository?.repositoryName && (
                 <div>
                   <div className="uppercase text-xs text-gh-gray-100 ">
                     <Icon

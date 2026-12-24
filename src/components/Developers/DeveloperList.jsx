@@ -4,9 +4,17 @@ import DeveloperCard from "./DeveloperCard";
 import Navbar from "../Navbar";
 import DeveloperFilters from "../Filters/DeveloperFilters";
 //The trending API is offline, so this reads made-up sample data
-const fetchDevelopers = () => {
-  return axios.get("/sample-data/developers.json");
+const fetchDevelopers = async () => {
+  const { data } = await axios.get("/sample-data/developers.json");
+  //A card needs these fields; without the check a wrong answer blanks the page
+  const isComplete = (developer) =>
+    developer?.username && developer.name && developer.url;
+  if (!Array.isArray(data) || !data.every(isComplete)) {
+    throw new Error("The answer is not a complete list of developers");
+  }
+  return data;
 };
+
 function DeveloperList() {
   const { isLoading, data, isError, error } = useQuery({
     queryKey: ["developers"],
@@ -27,7 +35,7 @@ function DeveloperList() {
           <p className="m-2 text-white">Fetching trending items...</p>
         )}
         {data &&
-          data?.data.map((developer) => (
+          data.map((developer) => (
             <DeveloperCard key={developer.rank} developer={developer} />
           ))}
       </div>
