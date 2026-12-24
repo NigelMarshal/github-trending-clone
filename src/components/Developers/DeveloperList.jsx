@@ -22,7 +22,7 @@ function DeveloperList() {
       </nav>
       <div className="rounded-b-lg border border-gh-border border-t-0">
         {/* Loading message and error handling through react query */}
-        {isError && <h2>{error.message}</h2>}
+        {isError && <h2 className="m-2 text-white">{error.message}</h2>}
         {isLoading && (
           <p className="m-2 text-white">Fetching trending items...</p>
         )}
