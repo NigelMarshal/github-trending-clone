@@ -1,0 +1,98 @@
+[
+  {
+    "rank": 1,
+    "username": "sample-ana",
+    "name": "Sample Ana",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "tiny-router",
+      "description": "A small router for single page apps, with nested routes and no dependencies.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 2,
+    "username": "sample-bo",
+    "name": "Sample Bo",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "paper-charts",
+      "description": "Hand-drawn looking charts for the browser, from plain JSON.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 3,
+    "username": "sample-chi",
+    "name": "Sample Chi",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "quick-seed",
+      "description": "Fills a local database with believable test data in one command.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 4,
+    "username": "sample-dev",
+    "name": "Sample Dev",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "mossy",
+      "description": "A calm dark theme for code editors and terminals.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 5,
+    "username": "sample-eli",
+    "name": "Sample Eli",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "snapdiff",
+      "description": "Compares two folders of screenshots and shows only what changed.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 6,
+    "username": "sample-fay",
+    "name": "Sample Fay",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "form-kit-lite",
+      "description": "Accessible form fields with validation that reads like plain English.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 7,
+    "username": "sample-gus",
+    "name": "Sample Gus",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "night-train",
+      "description": "Plans train trips across borders and finds the overnight connections.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  },
+  {
+    "rank": 8,
+    "username": "sample-hana",
+    "name": "Sample Hana",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "avatar": "/sample-data/avatar.svg",
+    "popularRepository": {
+      "repositoryName": "css-garden",
+      "description": "A collection of layouts made with modern CSS only.",
+      "url": "https://github.com/NigelMarshal/github-trending-clone"
+    }
+  }
+]
