@@ -39,10 +39,7 @@ function RepoCard({ repo }) {
           />
           {repo.totalStars.toLocaleString()}
         </a>
-        <a
-          className="mr-3"
-          href={repo.url + "/network/members." + repo.repositoryName}
-        >
+        <a className="mr-3" href={repo.url + "/forks"}>
           <Icon
             className="text-gh-gray-100 align-text-bottom inline-block mr-1"
             icon="octicon:repo-forked-16"

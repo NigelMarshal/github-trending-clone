@@ -21,9 +21,9 @@ function App() {
         <Wrapper className="container sm:container mx-auto pdng-responsive">
           <Router>
             <Routes>
-              <Route path="/" element={<Navigate to="/trending" replace />} />
               <Route path="/trending/*" element={<RepoList />} />
               <Route path="/developers/*" element={<DeveloperList />} />
+              <Route path="*" element={<Navigate to="/trending" replace />} />
             </Routes>
           </Router>
           <Footer />

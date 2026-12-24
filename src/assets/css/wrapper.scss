@@ -32,11 +32,11 @@
     border-radius: 5px;
     border: solid 1px #30363d;
   }
+}
 
-  &__option {
-    border-bottom: solid 1px #21262d;
-  }
-  &__option:last-child {
+.react-select__option {
+  border-bottom: solid 1px #21262d;
+  &:last-child {
     border-bottom: none;
   }
 }

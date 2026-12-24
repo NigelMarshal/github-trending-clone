@@ -12,9 +12,7 @@ function DeveloperCard({ developer }) {
   }, []);
   return (
     <article className="border border-gh-border border-t-0 border-l-0 border-r-0 last:rounded-b-lg last:border-b-0 p-4 flex">
-      <a className="text-gh-gray-100" href={"#pa-" + developer.username}>
-        {developer.rank}
-      </a>
+      <span className="text-gh-gray-100">{developer.rank}</span>
       <div className="mx-3">
         <a href={developer.url}>
           <img

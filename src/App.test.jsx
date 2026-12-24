@@ -127,3 +127,10 @@ test.each(["/trending", "/developers"])(
     expect(screen.queryAllByRole("link", { name: "" })).toHaveLength(0);
   }
 );
+
+test("an unknown address leads to the repositories page", async () => {
+  window.history.pushState({}, "", "/nothing-here");
+  render(<App />);
+  expect(await screen.findAllByRole("article")).toHaveLength(8);
+  expect(window.location.pathname).toBe("/trending");
+});
