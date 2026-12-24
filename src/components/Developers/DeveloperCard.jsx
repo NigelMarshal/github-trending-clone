@@ -12,7 +12,7 @@ function DeveloperCard({ developer }) {
   }, []);
   return (
     <article className="border border-gh-border border-t-0 border-l-0 border-r-0 last:rounded-b-lg last:border-b-0 p-4 flex">
-      <a className="text-gray-500" href={"#pa-" + developer.username}>
+      <a className="text-gh-gray-100" href={"#pa-" + developer.username}>
         {developer.rank}
       </a>
       <div className="mx-3">
@@ -28,10 +28,10 @@ function DeveloperCard({ developer }) {
       <div className="sm:flex flex-auto">
         <div className="w-10/12 md:flex">
           <div className="w-1/2">
-            <h2 className="font-semibold text-gh-light-blue">
+            <h2 className="font-semibold text-blue-500">
               <a href={developer.url}>{developer.name}</a>
             </h2>
-            <p className="text-gh-gray-100 hover:underline hover:text-gh-light-blue">
+            <p className="text-gh-gray-100 hover:underline hover:text-blue-500">
               <a href={developer.url}>{developer.username}</a>
             </p>
           </div>
@@ -51,7 +51,7 @@ function DeveloperCard({ developer }) {
                   <h3 className="font-semibold">
                     <a
                       href={developer.popularRepository.url}
-                      className="text-gh-light-blue hover:underline"
+                      className="text-blue-500 hover:underline"
                     >
                       <Icon
                         className="text-gh-gray-100 inline-block mr-2"

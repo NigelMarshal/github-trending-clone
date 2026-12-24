@@ -24,9 +24,9 @@ function RepoCard({ repo }) {
         </a>
       </h2>
       {repo.description && (
-        <p className="text-gray-500 text-sm mb-2">{repo.description}</p>
+        <p className="text-gh-gray-100 text-sm mb-2">{repo.description}</p>
       )}
-      <div className="text-gray-500 mt-2 flex flex-row text-xs flex-wrap">
+      <div className="text-gh-gray-100 mt-2 flex flex-row text-xs flex-wrap">
         {repo.language && (
           <span className="mr-3 mb-2 lg:mb-0 md:mb-0">{repo.language}</span>
         )}

@@ -12,6 +12,7 @@ function customTheme(theme) {
       primary: "#1f6feb",
       neutral0: "white",
       neutral80: "#8b949e",
+      neutral50: "#8b949e",
       neutral20: "#8b949e",
     },
     control: (provided) => ({
