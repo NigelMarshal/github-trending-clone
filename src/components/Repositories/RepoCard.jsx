@@ -7,7 +7,7 @@ function RepoCard({ repo }) {
       <div className="float-right">
         <FavouriteButton />
       </div>
-      <h1 className="font-bold">
+      <h2 className="font-bold">
         <a
           className="text-blue-500 text-xl font-medium no-underline hover:underline"
           href={repo.url}
@@ -22,7 +22,7 @@ function RepoCard({ repo }) {
           <span>{repo.username} / </span>
           {repo.repositoryName}
         </a>
-      </h1>
+      </h2>
       {repo.description && (
         <p className="text-gray-500 text-sm mb-2">{repo.description}</p>
       )}
@@ -61,7 +61,7 @@ function RepoCard({ repo }) {
                   src={developer.avatar}
                   width={20}
                   height={20}
-                  alt=""
+                  alt={"@" + developer.username}
                 />
               </a>
             ))}

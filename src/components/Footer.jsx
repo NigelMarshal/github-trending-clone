@@ -7,6 +7,7 @@ function Footer() {
         <li>
           <a
             href="https://github.com"
+            aria-label="GitHub"
             target="_blank"
             rel="noopener noreferrer"
           >

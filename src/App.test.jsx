@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
+import App from "./App";
 import DeveloperList from "./components/Developers/DeveloperList";
 import RepoList from "./components/Repositories/RepoList";
 
@@ -115,3 +116,14 @@ test("the language filter shows only the repositories in that language", async (
   choose("Any language");
   expect(screen.getAllByRole("article")).toHaveLength(8);
 });
+
+test.each(["/trending", "/developers"])(
+  "%s has one main heading and a name on every link",
+  async (address) => {
+    window.history.pushState({}, "", address);
+    render(<App />);
+    await screen.findAllByRole("article");
+    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
+    expect(screen.queryAllByRole("link", { name: "" })).toHaveLength(0);
+  }
+);
