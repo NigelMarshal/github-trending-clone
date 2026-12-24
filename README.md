@@ -2,7 +2,7 @@
 
 # GitHub Trending Page Clone
 
-I created a clone of the GitHub Trending page built with React and styled with Tailwind. It consists of two pages which are routed through react router and pulling in API data with React query and axios. The custom dropdown filters are made using react-select and are searchable. Users can view the latest trending repos and developers just like the GitHub trending page and the page is responsive...of course. 
+I created a clone of the GitHub Trending page built with React and styled with Tailwind. It consists of two pages which are routed through react router and loading their data with React query and axios. The custom dropdown filters are made using react-select and are searchable. Users can view trending repos and developers just like on the GitHub trending page (made-up sample data, see below) and the page is responsive...of course. 
 
 ## Technologies used:
 
@@ -22,9 +22,9 @@ https://user-images.githubusercontent.com/11574237/149673693-a16ae038-2b87-4482-
 
 
 
-Built with Vite, the user can interact with either the developer page or repository page through react router and data is being fetched from a custom API, to load in the trending data. The app is setup to run a proxy for API calls to prevent CORS issues (see `vite.config.js`). The API I used (`gh-trending-api.herokuapp.com`) is offline now, so both pages show an error message instead of the lists.
+Built with Vite, the user can interact with either the developer page or repository page through react router and the lists are fetched with axios. The trending API I used is offline now, so the app loads made-up sample data from `public/sample-data` instead.
 
-I used Tailwind CSS and set a custom theme to match the GitHub colour palette. For data fetching I paired axios with react query as it can handle data fetching, error handling and caching without needing to incorporate state management. I've also used react select to emulate the filter dropdowns and users can search through the options they want and select. The API has some limitations so it was not possible to filter data through use effect; however the flexibility is there, thanks to the callback functions react select provides.
+I used Tailwind CSS and set a custom theme to match the GitHub colour palette. For data fetching I paired axios with react query as it can handle data fetching, error handling and caching without needing to incorporate state management. I've also used react select to emulate the filter dropdowns and users can search through the options they want and select. The API had some limitations so it was not possible to filter data through use effect; however the flexibility is there, thanks to the callback functions react select provides.
 
 ![How to use](https://media.giphy.com/media/Wsju5zAb5kcOfxJV9i/giphy.gif)
 

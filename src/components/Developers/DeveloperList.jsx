@@ -3,9 +3,9 @@ import { useQuery } from "@tanstack/react-query";
 import DeveloperCard from "./DeveloperCard";
 import Navbar from "../Navbar";
 import DeveloperFilters from "../Filters/DeveloperFilters";
-//Fetch data through locally set up proxy
+//The trending API is offline, so this reads made-up sample data
 const fetchDevelopers = () => {
-  return axios.get("/developers");
+  return axios.get("/sample-data/developers.json");
 };
 function DeveloperList() {
   const { isLoading, data, isError, error } = useQuery({

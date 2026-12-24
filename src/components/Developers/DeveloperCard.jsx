@@ -62,7 +62,7 @@ function DeveloperCard({ developer }) {
                       &nbsp;{developer.popularRepository.repositoryName}
                     </a>
                   </h1>
-                  <div className="text-xs">
+                  <div className="text-xs text-gh-gray-100">
                     {developer.popularRepository.description}
                   </div>
                 </div>

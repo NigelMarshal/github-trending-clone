@@ -4,9 +4,9 @@ import RepoCard from "./RepoCard";
 import Navbar from "../Navbar";
 import RepoFilters from "../Filters/RepoFilters";
 
-//Fetch data through CORS proxy
+//The trending API is offline, so this reads made-up sample data
 const fetchRepos = () => {
-  return axios.get("/repositories");
+  return axios.get("/sample-data/repositories.json");
 };
 function Repo() {
   const { isLoading, data, isError, error } = useQuery({

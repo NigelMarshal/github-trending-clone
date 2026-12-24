@@ -1,0 +1,246 @@
+[
+  {
+    "rank": 1,
+    "username": "sample-ana",
+    "repositoryName": "tiny-router",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "A small router for single page apps, with nested routes and no dependencies.",
+    "language": "TypeScript",
+    "totalStars": 12840,
+    "forks": 611,
+    "starsSince": 342,
+    "builtBy": [
+      {
+        "username": "sample-ana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-bo",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "username": "sample-bo",
+    "repositoryName": "paper-charts",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "Hand-drawn looking charts for the browser, from plain JSON.",
+    "language": "JavaScript",
+    "totalStars": 8125,
+    "forks": 402,
+    "starsSince": 287,
+    "builtBy": [
+      {
+        "username": "sample-bo",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-chi",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-dev",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "username": "sample-chi",
+    "repositoryName": "quick-seed",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "Fills a local database with believable test data in one command.",
+    "language": "Go",
+    "totalStars": 5310,
+    "forks": 198,
+    "starsSince": 240,
+    "builtBy": [
+      {
+        "username": "sample-chi",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-dev",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-eli",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-fay",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "username": "sample-dev",
+    "repositoryName": "mossy",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "A calm dark theme for code editors and terminals.",
+    "language": null,
+    "totalStars": 3977,
+    "forks": 254,
+    "starsSince": 195,
+    "builtBy": [
+      {
+        "username": "sample-dev",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-eli",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-fay",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-gus",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-hana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "username": "sample-eli",
+    "repositoryName": "snapdiff",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "Compares two folders of screenshots and shows only what changed.",
+    "language": "Rust",
+    "totalStars": 15022,
+    "forks": 730,
+    "starsSince": 171,
+    "builtBy": [
+      {
+        "username": "sample-eli",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-fay",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "username": "sample-fay",
+    "repositoryName": "form-kit-lite",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "Accessible form fields with validation that reads like plain English.",
+    "language": "TypeScript",
+    "totalStars": 2260,
+    "forks": 87,
+    "starsSince": 150,
+    "builtBy": [
+      {
+        "username": "sample-fay",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-gus",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-hana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "username": "sample-gus",
+    "repositoryName": "night-train",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "Plans train trips across borders and finds the overnight connections.",
+    "language": "Python",
+    "totalStars": 1894,
+    "forks": 120,
+    "starsSince": 133,
+    "builtBy": [
+      {
+        "username": "sample-gus",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-hana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-ana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-bo",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "username": "sample-hana",
+    "repositoryName": "css-garden",
+    "url": "https://github.com/NigelMarshal/github-trending-clone",
+    "description": "A collection of layouts made with modern CSS only.",
+    "language": "CSS",
+    "totalStars": 6408,
+    "forks": 515,
+    "starsSince": 118,
+    "builtBy": [
+      {
+        "username": "sample-hana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-ana",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-bo",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-chi",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      },
+      {
+        "username": "sample-dev",
+        "url": "https://github.com/NigelMarshal/github-trending-clone",
+        "avatar": "/sample-data/avatar.svg"
+      }
+    ]
+  }
+]
