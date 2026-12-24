@@ -8,8 +8,8 @@ const Navbar = () => {
           end
           to="/trending"
           className={({ isActive }) =>
-            `px-4 py-1.5 border-gh-border text-gh-gray-500 border border-r-0 rounded-l-md  text-sm font-medium ${
-              isActive ? "bg-gh-light-blue" : ""
+            `px-4 py-1.5 border-gh-border border border-r-0 rounded-l-md  text-sm font-medium ${
+              isActive ? "bg-gh-light-blue text-white" : "text-gh-gray-500"
             }`
           }
         >
@@ -20,8 +20,8 @@ const Navbar = () => {
         <NavLink
           to="/developers"
           className={({ isActive }) =>
-            `px-4 py-1.5 border-gh-border text-gh-gray-500 border border-l-0 rounded-r-md  text-sm font-medium ${
-              isActive ? "bg-gh-light-blue" : ""
+            `px-4 py-1.5 border-gh-border border border-l-0 rounded-r-md  text-sm font-medium ${
+              isActive ? "bg-gh-light-blue text-white" : "text-gh-gray-500"
             }`
           }
         >

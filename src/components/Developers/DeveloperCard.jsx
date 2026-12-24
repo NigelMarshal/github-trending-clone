@@ -12,13 +12,11 @@ function DeveloperCard({ developer }) {
   }, []);
   return (
     <article className="border border-gh-border border-t-0 border-l-0 border-r-0 last:rounded-b-lg last:border-b-0 p-4 flex">
-      <a className="text-gray-500" href={"#pa-" + developer.username}>
-        {developer.rank}
-      </a>
-      <div className="mx-3">
+      <span className="text-gh-gray-100">{developer.rank}</span>
+      <div className="mx-3 shrink-0">
         <a href={developer.url}>
           <img
-            className="rounded-full mx-5"
+            className="rounded-full sm:mx-5"
             width={48}
             src={developer.avatar}
             alt={"@" + developer.username}
@@ -27,17 +25,17 @@ function DeveloperCard({ developer }) {
       </div>
       <div className="sm:flex flex-auto">
         <div className="w-10/12 md:flex">
-          <div className="w-1/2">
-            <h1 className="font-semibold text-gh-light-blue">
+          <div className="md:w-1/2">
+            <h2 className="font-semibold text-blue-500">
               <a href={developer.url}>{developer.name}</a>
-            </h1>
-            <p className="text-gh-gray-100 hover:underline hover:text-gh-light-blue">
+            </h2>
+            <p className="text-gh-gray-100 hover:underline hover:text-blue-500">
               <a href={developer.url}>{developer.username}</a>
             </p>
           </div>
-          <div className="w-1/2">
+          <div className="md:w-1/2">
             <div className="lg:m-0 md:m-0 m-3">
-              {developer.popularRepository.repositoryName && (
+              {developer.popularRepository?.repositoryName && (
                 <div>
                   <div className="uppercase text-xs text-gh-gray-100 ">
                     <Icon
@@ -48,10 +46,10 @@ function DeveloperCard({ developer }) {
                     />
                     Popular repo
                   </div>
-                  <h1 className="font-semibold">
+                  <h3 className="font-semibold">
                     <a
                       href={developer.popularRepository.url}
-                      className="text-gh-light-blue hover:underline"
+                      className="text-blue-500 hover:underline"
                     >
                       <Icon
                         className="text-gh-gray-100 inline-block mr-2"
@@ -61,7 +59,7 @@ function DeveloperCard({ developer }) {
                       />
                       &nbsp;{developer.popularRepository.repositoryName}
                     </a>
-                  </h1>
+                  </h3>
                   <div className="text-xs text-gh-gray-100">
                     {developer.popularRepository.description}
                   </div>

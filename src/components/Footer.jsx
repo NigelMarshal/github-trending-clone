@@ -3,15 +3,16 @@ import { Icon } from "@iconify/react";
 function Footer() {
   return (
     <footer className="container container-lg mt-5 w-full">
-      <ul className="flex flex-wrap lg:flex-nowrap content-center py-5 border-t border-gh-border text-gh-gray-200 text-xs">
+      <ul className="flex flex-wrap lg:flex-nowrap content-center py-5 border-t border-gh-border text-gh-gray-100 text-xs">
         <li>
           <a
             href="https://github.com"
+            aria-label="GitHub"
             target="_blank"
             rel="noopener noreferrer"
           >
             <Icon
-              className="mr-2 mb-2 align-text-bottom inline-block hover:text-gh-gray-100"
+              className="mr-2 mb-2 align-text-bottom inline-block hover:text-gh-gray-500"
               icon="octicon:mark-github-16"
               height={24}
               width={24}
