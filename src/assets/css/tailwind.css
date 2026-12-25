@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* Only these sizes, and without a line height of their own */
+  --text-*: initial;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-tiny: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 4rem;
+  --text-7xl: 5rem;
+
+  --color-gh-gray-900: #161b22;
+  --color-gh-gray-800: #0d1117;
+  --color-gh-gray-700: #21262d;
+  --color-gh-white: #f0f6fc;
+  --color-gh-gray-500: #c9d1d9;
+  --color-gh-gray-200: #484f58;
+  --color-gh-gray-100: #8b949e;
+  --color-gh-border: #30363d;
+  --color-gh-light-blue: #1f6feb;
+  --color-gh-link-blue: #58a6ff;
+  --color-gh-orange: #c06a08;
+  --color-gh-highlight: #e3b341;
+  --color-gh-pink: #db61a2;
+
+  /* The Tailwind 3 values; version 4 has others under these names */
+  --font-sans:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  --color-blue-500: #3b82f6;
+  --color-gray-400: #9ca3af;
+}
+
+@layer base {
+  /* Tailwind 4 gives buttons the default cursor */
+  button {
+    cursor: pointer;
+  }
+}

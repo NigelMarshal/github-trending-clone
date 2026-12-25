@@ -7,8 +7,8 @@ I created a clone of the GitHub Trending page built with React and styled with T
 ## Technologies used:
 
 - ReactJS 19, built with Vite 8
-- Tailwind CSS 3 (Initially I was going to go with Primer but decided to go with Tailwind due to it being light weight and I wanted flexibility with customization. The app did not justify just yet to use a full blown component library)
-- React Router 7
+- Tailwind CSS 4 (Initially I was going to go with Primer but decided to go with Tailwind due to it being light weight and I wanted flexibility with customization. The app did not justify just yet to use a full blown component library)
+- React Router 8
 - React query (TanStack Query 5)
 - Axios 1
 - React select 5
@@ -30,7 +30,7 @@ I used Tailwind CSS and set a custom theme to match the GitHub colour palette. F
 
 ## How to get this up and running on my machine?
 
-You need Node 20.19+, 22.13+ or 24+
+You need Node 22.22+ or 24+
 
 Just clone this repo
 
