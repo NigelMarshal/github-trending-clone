@@ -7,7 +7,7 @@ const SponsorButton = () => {
       href="https://github.com/sponsors/community"
       target="_blank"
       rel="noopener noreferrer"
-      className="text-xs font-bold py-1 px-4 mx-2 flex bg-gh-gray-700 rounded border-gh-border border items-center text-gh-gray-500 hover:border-gh-gray-100"
+      className="text-xs font-bold py-1 px-4 mx-2 flex bg-gh-gray-700 rounded-sm border-gh-border border items-center text-gh-gray-500 hover:border-gh-gray-100"
     >
       <Icon
         className="text-gh-pink mr-2"

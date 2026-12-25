@@ -8,7 +8,7 @@ const FavouriteButton = () => {
     <>
       <button
         onClick={() => setFavourite(!favourite)}
-        className="text-gh-gray-500 text-xs font-bold py-1 px-5 flex bg-gh-gray-700 rounded border-gh-border border items-center hover:border-gh-gray-100"
+        className="text-gh-gray-500 text-xs font-bold py-1 px-5 flex bg-gh-gray-700 rounded-sm border-gh-border border items-center hover:border-gh-gray-100"
       >
         <Icon
           className={`${

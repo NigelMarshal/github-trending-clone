@@ -7,7 +7,7 @@ I created a clone of the GitHub Trending page built with React and styled with T
 ## Technologies used:
 
 - ReactJS 19, built with Vite 8
-- Tailwind CSS 3 (Initially I was going to go with Primer but decided to go with Tailwind due to it being light weight and I wanted flexibility with customization. The app did not justify just yet to use a full blown component library)
+- Tailwind CSS 4 (Initially I was going to go with Primer but decided to go with Tailwind due to it being light weight and I wanted flexibility with customization. The app did not justify just yet to use a full blown component library)
 - React Router 7
 - React query (TanStack Query 5)
 - Axios 1
