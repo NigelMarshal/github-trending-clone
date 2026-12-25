@@ -24,13 +24,13 @@ https://user-images.githubusercontent.com/11574237/149673693-a16ae038-2b87-4482-
 
 Built with Vite, the user can interact with either the developer page or repository page through react router and the lists are fetched with axios. The trending API I used is offline now, so the app loads made-up sample data from `public/sample-data` instead.
 
-I used Tailwind CSS and set a custom theme to match the GitHub colour palette. For data fetching I paired axios with react query as it can handle data fetching, error handling and caching without needing to incorporate state management. I've also used react select for the language filter: users can search for a language, and the page then shows only the repos in that language. The sample data has no spoken languages or dates, and no language for a developer, so those filters of the real page are not here.
+I used Tailwind CSS and set a custom theme to match the GitHub colour palette. For data fetching I paired axios with react query as it can handle data fetching, error handling and caching without needing to incorporate state management. I've also used react select for the language filter: users can search for a language, and the page then shows only the repos in that language.
 
 ![How to use](https://media.giphy.com/media/Wsju5zAb5kcOfxJV9i/giphy.gif)
 
 ## How to get this up and running on my machine?
 
-You need Node 20.19+, 22.13+ or 24+ (`npm test` needs 22.22.2+ or 24.15+)
+You need Node 20.19+, 22.13+ or 24+
 
 Just clone this repo
 
@@ -40,6 +40,6 @@ run `npm install` to install the necessary packages
 
 and then run `npm start` to boot up local server and open http://localhost:3000 which will load the home page(redirects to /trending)
 
-`npm run build` makes the production version in the `build` folder, `npm run preview` serves it, `npm run lint` checks the code and `npm test` runs the tests
+`npm run build` makes the production version in the `build` folder and `npm run preview` serves it
 
 And you're all ready to go!
